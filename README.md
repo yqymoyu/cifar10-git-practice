@@ -1,1 +1,7 @@
-# **本练习使用 PyTorch Tutorials 的 Training a Classifier 笔记本。**
+个人信息
+
+班级：机器（科创）241
+
+姓名：余秋瑜
+
+学号：32407400063
